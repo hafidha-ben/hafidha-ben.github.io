@@ -513,12 +513,12 @@ h2 {
   display: none;
 }
 
-
-
 .exp-entry h3 {
   font: 500 1.2rem/1.25 var(--serif);
   margin: 0;
   color: var(--ink);
+  display: block;
+  flex: 1 1 auto;
 }
 
 .exp-head-row {
@@ -528,11 +528,6 @@ h2 {
   flex-wrap: nowrap;
   gap: .75rem;
   width: 100%;
-}
-
-.exp-entry h3 {
-  display: block;
-  flex: 1 1 auto;
 }
 
 .exp-head-row::after {
@@ -1260,7 +1255,6 @@ footer .wrap {
   .facts { grid-template-columns: 1fr; }
 }
 
-
 @keyframes panelReveal {
   from {
     opacity: 0;
@@ -1289,10 +1283,6 @@ footer .wrap {
   .vignette-more[open] > *:not(summary) {
     animation: none;
   }
-}
-
-
-
 }
 
 @media (min-width: 821px) {
