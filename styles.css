@@ -1310,3 +1310,17 @@ footer .wrap {
 .recog li{padding:.8rem 0;border-top:1px solid var(--rule);color:var(--muted)}
 .recog li strong{display:block;color:var(--ink);font-weight:600}
 @media(max-width:820px){.recog{grid-template-columns:1fr}}
+
+
+/* Hors piste : trois histoires, puis deux lignes courtes */
+.beyond.beyond-stories { grid-template-columns: repeat(3, 1fr); }
+.beyond.beyond-stories li { min-height: 190px; padding-bottom: 1.4rem; }
+.beyond.beyond-stories .beyond-content { max-width: 100%; }
+.beyond.beyond-stories .beyond-kicker { display:block; font: 600 .72rem var(--sans, inherit); letter-spacing: .08em; text-transform: uppercase; color: var(--accent); margin-bottom: .35rem; }
+.beyond.beyond-stories p { margin: .35rem 0 0; line-height: 1.55; }
+.beyond.beyond-short { grid-template-columns: repeat(2, 1fr); margin-top: 1.25rem; padding-top: 0; border-top: 0; }
+.beyond.beyond-short li { min-height: 0; }
+@media (max-width: 820px) {
+  .beyond.beyond-stories, .beyond.beyond-short { grid-template-columns: 1fr; }
+  .beyond.beyond-stories li { min-height: 0; }
+}
