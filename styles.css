@@ -1612,3 +1612,6 @@ header .wrap{flex-wrap:nowrap;gap:.75rem}
 .contact-actions .btn-ghost:hover{background:var(--ink);color:#fff}
 .contact-stack .contact-card{background:rgba(252,253,251,.42);-webkit-backdrop-filter:blur(1.5px);backdrop-filter:blur(1.5px)}
 .work-card{-webkit-backdrop-filter:blur(1.5px);backdrop-filter:blur(1.5px)}
+.contact-actions{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+.contact-actions .btn,.contact-actions .btn-ghost{width:100%;min-width:0;box-sizing:border-box;min-height:48px}
+@media (max-width:420px){.contact-actions{grid-template-columns:1fr}}
