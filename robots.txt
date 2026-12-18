@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hafidhabenyahia.github.io/sitemap.xml
