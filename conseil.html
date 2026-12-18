@@ -203,10 +203,19 @@
   <div class="contact-cta-group">
     <a class="primary-action" href="https://forms.gle/DEh6WNCA3u7aWnNG6" target="_blank" rel="noopener noreferrer">Formulaire de cadrage B2B</a>
     <a href="https://calendar.app.google/f3LcfBA3sCh7hRLeA" target="_blank" rel="noopener noreferrer">Prendre rendez-vous</a>
+    <a href="#" class="js-mail" data-mail="aGFmaWRoYS5iZW4ucHJvQGdtYWlsLmNvbQ==">Écrire par e-mail</a>
   </div>
 </div></div></section>
 </main>
 <footer><div class="wrap"><span>© 2026 Hafidha Benyahia</span><span><a href="mentions-legales.html">Mentions légales</a> · <a href="confidentialite.html">Politique de confidentialité</a> · <a href="index.html">Hafidha Benyahia</a></span></div></footer>
 <script data-goatcounter="https://hafidha-ben.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+document.querySelectorAll('.js-mail').forEach(el => {
+  el.addEventListener('click', e => {
+    e.preventDefault();
+    window.location.href = 'mailto:' + atob(el.getAttribute('data-mail'));
+  });
+});
+</script>
 </body>
 </html>

@@ -1359,3 +1359,5 @@ footer .wrap {
 @media (prefers-reduced-motion: reduce) { .route::after { transition: none; transform: scaleX(1); } .route li { opacity: 1; transform: none; transition: none; } }
 .route li { z-index: 1; }
 .route li::before { background: var(--paper); }
+
+.work-mode{margin-top:1rem;font-size:.95rem;color:var(--muted);max-width:40ch}
