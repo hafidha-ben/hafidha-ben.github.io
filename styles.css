@@ -1534,3 +1534,5 @@ header .wrap{flex-wrap:nowrap;gap:.75rem}
 .all-roles>summary::after{content:"+";font-size:1.2rem;line-height:1}
 .all-roles[open]>summary::after{content:"–"}
 .sticky-cta{display:none!important}
+.beyond-line{margin:1.5rem 0 0;color:var(--muted);font-size:.98rem;line-height:1.7;padding-top:1rem;border-top:1px solid var(--rule)}
+.beyond-line strong{color:var(--ink)}
