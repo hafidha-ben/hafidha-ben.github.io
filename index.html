@@ -15,25 +15,19 @@
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://hafidha-ben.github.io/">
 <meta property="og:type" content="profile">
-<link rel="stylesheet" href="styles.css?v=30">
+<link rel="stylesheet" href="styles.css?v=31">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Hafidha Benyahia","jobTitle":"Manager Stratégie & Transformation","url":"https://hafidha-ben.github.io/","knowsAbout":["Stratégie","Transformation","Innovation et santé","Life Sciences"],"sameAs":["https://www.linkedin.com/in/hafidhabenyahia"],"alumniOf":["UCLAx","University of Besançon"]}</script>
 </head>
 <body id="top">
 <a class="skip" href="#main">Aller au contenu</a>
 <header><div class="wrap">
 <a class="brand" href="#top">Hafidha Benyahia</a>
-<nav class="desktop-nav" aria-label="Navigation principale">
-<a href="#realisations">Réalisations</a><a href="#experience">Parcours</a><a href="#reconnaissance">Reconnaissance</a><a href="#formation">Formation</a><a href="#contact">Contact</a><a class="advisory" href="conseil.html">Conseil B2B</a><span class="lang" aria-current="true" lang="fr">FR</span><a href="en/" hreflang="en" lang="en">EN</a>
-</nav>
-<div class="mobile-quick-links" aria-label="Navigation principale">
-<a class="quick-nav-btn is-active-target" href="#top">Profil</a><a class="quick-nav-btn" href="conseil.html">Conseil B2B</a>
+<div class="hdr-switch" role="group" aria-label="Choix de la page"><a href="#top" aria-current="page">Profil</a><a href="conseil.html">Conseil B2B</a></div>
+<div class="hdr-right">
+<details class="hdr-menu"><summary aria-label="Menu"><span>Menu</span><span class="menu-bars" aria-hidden="true"></span></summary>
+<nav class="hdr-panel" aria-label="Navigation principale"><a href="#realisations">Réalisations</a><a href="#experience">Parcours</a><a href="#reconnaissance">Reconnaissance</a><a href="#formation">Formation</a><a href="#contact">Contact</a></nav></details>
+<a class="hdr-lang" href="en/" hreflang="en" lang="en" title="Switch to English" aria-label="Switch to English"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg><span>EN</span></a>
 </div>
-<details class="mobile-menu">
-<summary aria-label="Menu"><span>Menu</span><span class="menu-bars" aria-hidden="true"></span></summary>
-<nav class="mobile-nav-panel" onclick="this.parentElement.removeAttribute('open')" aria-label="Navigation principale">
-<a href="#realisations">Réalisations</a><a href="#experience">Parcours</a><a href="#reconnaissance">Reconnaissance</a><a href="#formation">Formation</a><a href="#contact">Contact</a><span class="lang" aria-current="true" lang="fr">FR</span><a href="en/" hreflang="en" lang="en">EN</a>
-</nav>
-</details>
 </div></header>
 
 <main id="main">
@@ -287,10 +281,11 @@ document.querySelectorAll('.js-mail').forEach(el => {
 var bar=document.querySelector('.sticky-cta'),ct=document.getElementById('contact');
 function upd(){if(!bar)return;var y=window.scrollY,r=ct?ct.getBoundingClientRect():null;bar.classList.toggle('on',y>700&&!(r&&r.top<window.innerHeight*0.6))}
 window.addEventListener('scroll',upd,{passive:true});upd();
-var links=[].slice.call(document.querySelectorAll('.desktop-nav a[href^="#"]')),map=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
+var links=[].slice.call(document.querySelectorAll('.hdr-panel a[href^="#"]')),map=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
 function spy(){var p=window.scrollY+140,cur=-1;map.forEach(function(el,i){if(el&&el.offsetTop<=p)cur=i});links.forEach(function(a,i){if(i===cur)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')})}
 window.addEventListener('scroll',spy,{passive:true});spy();
 })();
 </script>
+<script>(function(){var d=document.querySelector('.hdr-menu');if(!d)return;d.addEventListener('click',function(e){if(e.target.closest('.hdr-panel a'))d.removeAttribute('open')});document.addEventListener('click',function(e){if(!d.contains(e.target))d.removeAttribute('open')});document.addEventListener('keydown',function(e){if(e.key==='Escape')d.removeAttribute('open')})})();</script>
 </body>
 </html>
