@@ -1615,3 +1615,10 @@ header .wrap{flex-wrap:nowrap;gap:.75rem}
 .contact-actions{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
 .contact-actions .btn,.contact-actions .btn-ghost{width:100%;min-width:0;box-sizing:border-box;min-height:48px}
 @media (max-width:420px){.contact-actions{grid-template-columns:1fr}}
+.voice figcaption{min-height:6.6rem}
+@media (max-width:820px){.voice figcaption{min-height:0}}
+.contact-actions .span2{grid-column:1/-1}
+.proof-card .vignette-points{margin-top:1rem}
+/* Citations : guillemets alignés */
+.voice blockquote{min-height:11rem}
+@media (max-width:820px){.voice blockquote{min-height:0}}
