@@ -1492,3 +1492,47 @@ section{padding:4.5rem 0}
 @media (max-width:820px){.advisory-hero.hero-cover{padding:2.6rem 0 2.5rem}}
 .advisory-hero.hero-cover h1{max-width:12.5em;font-size:clamp(2.2rem,4.4vw,3.4rem)}
 .vignette-figure{min-height:3.7rem;align-content:flex-start}
+/* Contact : carte translucide, photo dans le bon sens (micro visible) */
+#contact{background-position:right center}
+.contact-card{margin-left:0;background:rgba(252,253,251,.74);-webkit-backdrop-filter:blur(1.5px);backdrop-filter:blur(1.5px)}
+@media (max-width:820px){#contact{background-position:top center}.contact-card{background:var(--surface)}}
+
+/* En-tête simplifié : bascule Profil / B2B + menu déroulant + langue */
+header .wrap{flex-wrap:nowrap;gap:.75rem}
+.hdr-switch{display:inline-flex;border:1px solid var(--accent);border-radius:999px;overflow:hidden;font-size:.9rem;margin:0 auto}
+.hdr-switch a{color:var(--accent);text-decoration:none;padding:.4rem 1rem;white-space:nowrap;min-height:40px;display:inline-flex;align-items:center}
+.hdr-switch a[aria-current="page"]{background:var(--accent);color:#fff;font-weight:600}
+.hdr-switch a:not([aria-current]):hover{background:rgba(30,91,82,.1);text-decoration:none}
+.hdr-right{display:flex;align-items:center;gap:.5rem;position:relative}
+.hdr-menu{position:relative}
+.hdr-menu>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:.5rem;min-height:40px;padding:0 .8rem;border:1px solid var(--rule);border-radius:2px;color:var(--ink);font-size:.9rem;background:var(--surface)}
+.hdr-menu>summary::-webkit-details-marker{display:none}
+.hdr-menu .menu-bars{display:inline-block;width:14px;height:2px;background:currentColor;box-shadow:0 -4px 0 currentColor,0 4px 0 currentColor}
+.hdr-menu[open]>summary{border-color:var(--ink)}
+.hdr-panel{position:absolute;right:0;top:calc(100% + .5rem);min-width:220px;background:var(--surface);border:1px solid var(--rule);border-top:2px solid var(--ink);box-shadow:0 14px 34px rgba(15,31,51,.16);display:flex;flex-direction:column;padding:.35rem 0;z-index:30}
+.hdr-panel a{color:var(--ink);text-decoration:none;padding:.7rem 1.1rem;min-height:44px;display:flex;align-items:center;font-size:.98rem}
+.hdr-panel a:hover,.hdr-panel a[aria-current="location"]{background:var(--paper);color:var(--accent);box-shadow:none;text-decoration:none}
+.hdr-lang{display:inline-flex;align-items:center;gap:.3rem;min-height:40px;padding:0 .3rem;color:var(--muted);text-decoration:none;font-size:.88rem;font-weight:600}
+.hdr-lang:hover{color:var(--ink)}
+@media (max-width:820px){
+ header .wrap{flex-wrap:wrap;row-gap:.5rem;padding-top:.6rem;padding-bottom:.6rem}
+ .hdr-right{margin-left:auto}
+ .hdr-switch{order:3;width:100%;margin:0}
+ .hdr-switch a{flex:1;justify-content:center}
+ .hdr-menu>summary span:first-child{display:inline}
+}
+@media (max-width:820px){
+ .hdr-right,.hdr-menu{position:static}
+ .hdr-panel{right:1rem;left:auto;top:100%;margin-top:.1rem;width:min(280px,calc(100vw - 2rem))}
+}
+@media (max-width:820px){.brand{order:0}.hdr-right{order:1}}
+
+/* Épuration : Parcours (détail replié), plus de barre collante ni bande de chiffres */
+.all-roles{margin-top:1.5rem}
+.all-roles>summary{cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:.5rem;color:var(--accent);font-weight:600;min-height:44px;border-bottom:1px solid var(--accent)}
+.all-roles>summary::-webkit-details-marker{display:none}
+.all-roles>summary::after{content:"+";font-size:1.2rem;line-height:1}
+.all-roles[open]>summary::after{content:"–"}
+.sticky-cta{display:none!important}
+.beyond-line{margin:1.5rem 0 0;color:var(--muted);font-size:.98rem;line-height:1.7;padding-top:1rem;border-top:1px solid var(--rule)}
+.beyond-line strong{color:var(--ink)}
