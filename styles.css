@@ -1874,3 +1874,10 @@ body.b2b-dark #contact::before,body.b2b-dark #contact::after{display:none!import
 /* Parcours : mains visibles sous la carte de la frise */
 @media (min-width:821px){.stage{height:470px!important;background-position:center bottom!important}.stage-card{margin-top:-40px!important}}
 @media (max-width:820px){.stage-card{margin-top:-22px!important}}
+
+/* Stories de l'accueil : carrousel horizontal sur mobile, comme les témoignages et Hors piste */
+@media (max-width:820px){
+  .stories-teaser{display:flex!important;gap:.9rem;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;margin:1.2rem -1.25rem 0;padding:0 1.25rem .6rem;scrollbar-width:none}
+  .stories-teaser::-webkit-scrollbar{display:none}
+  .stories-teaser .story-tile{flex:0 0 82%;scroll-snap-align:center}
+}
