@@ -1824,12 +1824,12 @@ body.b2b-dark #contact::before,body.b2b-dark #contact::after{display:none!import
 
 /* Stories sur l'accueil : photo en tête de carte */
 .story-tile{padding:0;overflow:hidden}
-.story-tile-img{display:block;overflow:hidden;aspect-ratio:16/10;background:var(--rule)}
+.story-tile-img{display:block;overflow:hidden;aspect-ratio:4/3;background:var(--rule)}
 .story-tile-img img{display:block;width:100%;height:100%;object-fit:cover}
 .story-tile .story-kicker{margin:1.15rem 1.3rem 0}
 .story-tile strong{margin:0 1.3rem}
 .story-tile .story-more{margin:auto 1.3rem 1.2rem}
-.story-tile:nth-child(1) .story-tile-img img{object-position:50% 30%}
+.story-tile:nth-child(1) .story-tile-img img{object-position:50% 25%}
 
 /* Réalisations : « Contexte & résultat » en simple lien */
 .vignette-more summary,.vignette-more[open] summary{min-width:0;height:auto;padding:.2rem 0;background:none!important;border:0!important;color:var(--accent)!important;text-decoration:underline;text-decoration-color:rgba(30,91,82,.35);text-underline-offset:.3em;transition:text-decoration-color .2s}
