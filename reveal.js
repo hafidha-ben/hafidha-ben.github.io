@@ -1,6 +1,6 @@
 (function(){
   if(!("IntersectionObserver" in window)||window.matchMedia("(prefers-reduced-motion: reduce)").matches)return;
-  var sel=".vignette-card,.story-tile,.beyond-stories li,.story,.offer,.step,.proof-card,.recog-item,.contact-stack>*";
+  var sel=".vignette-card,.voice,.cred-card,.story-tile,.beyond-stories li,.story,.offer,.step,.proof-card,.recog-item,.contact-stack>*";
   var els=[].slice.call(document.querySelectorAll(sel));
   var h=document.querySelector(".hero-cover .wrap");if(h)h.classList.add("hero-in");
   var vh=window.innerHeight;
