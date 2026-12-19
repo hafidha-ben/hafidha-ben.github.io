@@ -1684,3 +1684,15 @@ header .wrap{flex-wrap:nowrap;gap:.75rem}
 .story-photo img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
 @media (min-width:821px){.story-photo img{aspect-ratio:16/9;object-position:center 40%}}
 @media (max-width:820px){.beyond-item{display:block}.beyond-item+.beyond-sep+.beyond-item{margin-top:.4rem}.beyond-sep{display:none}}
+
+/* ===== Hors piste : 5 cartes (3 + 2 centrées) ===== */
+@media (min-width:821px){
+  .beyond.beyond-five{grid-template-columns:repeat(6,1fr)}
+  .beyond.beyond-five li{grid-column:span 2}
+  .beyond.beyond-five li:nth-child(4){grid-column:2 / 4}
+  .beyond.beyond-five li:nth-child(5){grid-column:4 / 6}
+}
+.story-photo-pair{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin:0 0 1.2rem}
+.story-photo-pair .story-photo{margin:0}
+.story-photo-pair .story-photo img{aspect-ratio:4/3}
+@media (max-width:820px){.story-photo-pair{grid-template-columns:1fr}}
