@@ -1635,3 +1635,7 @@ header .wrap{flex-wrap:nowrap;gap:.75rem}
   .vignette-points li:nth-child(n+3){display:none}
   .vignette-card{gap:.6rem}
 }
+
+/* Citations centrées en hauteur dans leur bloc */
+.voice blockquote{display:flex;align-items:center;padding:1.4rem 1rem 1.4rem 2.3rem}
+.voice blockquote p{margin:0}
