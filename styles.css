@@ -1626,3 +1626,12 @@ header .wrap{flex-wrap:nowrap;gap:.75rem}
 
 /* photo contact : visage a gauche de la carte */
 @media (min-width:821px){#contact{background-position:62% center}}
+
+/* ===== Mobile (iPhone) : photos non écrasées, titre visible, réalisations allégées ===== */
+@media (max-width:820px){
+  .stage{height:235px;background-image:url("photos/scene-parole-mobile.jpg");background-size:cover;background-position:center 20%}
+  .stage-card{margin-top:-40px}
+  #contact{background-size:auto 250px;background-position:32% top;background-repeat:no-repeat;padding:230px 0 2.5rem}
+  .vignette-points li:nth-child(n+3){display:none}
+  .vignette-card{gap:.6rem}
+}
